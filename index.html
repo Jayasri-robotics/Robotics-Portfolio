@@ -1,29 +1,135 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jayasri Datchinamoorthy | Robotics</title>
-<meta name="description" content="Portfolio of Jayasri Datchinamoorthy, Robotics and Automation student interested in medical robotics.">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2"></head><body>
-<header><div class="wrap nav"><a class="name" href="#top">Jayasri Datchinamoorthy</a><nav><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
-<main id="top">
-<section class="wrap intro">
-<p class="role">B.E. Robotics and Automation · Final year</p>
-<h1>Building software for medical and surgical robotics.</h1>
-<p class="lead">I work on robot simulation and computer vision, with a focus on tremor filtering and hand rehabilitation.</p>
-<p><a class="btn" href="#work">See my projects</a> <a class="btn ghost" href="mailto:moorthyjayasri3@gmail.com">Email me</a></p>
-</section>
-<section id="work" class="band"><div class="wrap">
-<h2>Featured project</h2>
-<div class="feature"><div>
-<h3>Surgical Arm Tremor Filter</h3><p class="tools">ROS 2, SolidWorks, URDF, Python</p>
-<p>A software simulation of a surgical arm. I compared notch filters on 58 hand recordings from a public essential tremor dataset.</p>
-<p><a class="" href="https://github.com/Jayasri-robotics/surgical-arm-tremor-filter" target="_blank" rel="noopener">View code ↗</a></p></div>
-<div class="results"><p>Median tremor reduction</p><div class="bar"><span>Fixed notch, 6 Hz</span><b>40.7%</b><i style="width:40.7%"></i></div><div class="bar"><span>Adaptive notch</span><b>32.4%</b><i style="width:32.4%"></i></div><div class="bar"><span>Fixed notch, 8.5 Hz</span><b>16.9%</b><i style="width:16.9%"></i></div></div></div>
-<h2>More projects</h2><article class="row"><div><h3>Vision-Guided Hand Rehabilitation</h3><p class="tools">Python, OpenCV, MediaPipe</p></div><p>Tracks 21 hand landmarks and analyses finger joint angles to monitor rehabilitation exercises. Educational prototype, not clinically validated.</p><a class="" href="https://github.com/Jayasri-robotics/vision-guided-robotic-hand-rehabilitation" target="_blank" rel="noopener">View code ↗</a></article><article class="row"><div><h3>Robot Movement Simulator</h3><p class="tools">C++</p></div><p>A 5×5 grid simulator with obstacle detection, boundary checking and BFS shortest-path planning.</p><a class="" href="https://github.com/Jayasri-robotics/robot-movement-simulator" target="_blank" rel="noopener">View code ↗</a></article><article class="row"><div><h3>Obstacle Avoidance Robot</h3><p class="tools">C++</p></div><p>Grid-based simulation with movement control, obstacle handling and safe-path navigation.</p><a class="" href="https://github.com/Jayasri-robotics/obstacle-avoidance-robot" target="_blank" rel="noopener">View code ↗</a></article><article class="row"><div><h3>Computer Vision Applications</h3><p class="tools">Python, OpenCV, MediaPipe</p></div><p>Real-time hand tracking and gesture-based virtual painting.</p><a class="" href="https://github.com/Jayasri-robotics/computer-vision-opencv" target="_blank" rel="noopener">View code ↗</a></article>
-</div></section>
-<section id="skills" class="wrap"><h2>Skills</h2><dl><dt>Programming</dt><dd>Python, C++</dd><dt>Robotics</dt><dd>ROS 2, URDF, RViz, path planning</dd><dt>Computer vision</dt><dd>OpenCV, MediaPipe</dd><dt>CAD and tools</dt><dd>SolidWorks (beginner), Git, GitHub</dd></dl></section>
-<section id="education" class="wrap"><h2>Education</h2><h3>B.E. Robotics and Automation</h3>
-<p>Annai Mathammal Sheela Engineering College, Namakkal<br>Expected June 2027 · CGPA 7.79/10</p></section>
-<section id="contact" class="contact"><div class="wrap"><h2>Contact</h2><p>I am looking for robotics internships.</p>
-<p>moorthyjayasri3@gmail.com<br><a class="" href="https://www.linkedin.com/in/jayasri-datchinamoorthy-8b8473449/" target="_blank" rel="noopener">LinkedIn ↗</a> &nbsp; <a class="" href="https://github.com/Jayasri-robotics" target="_blank" rel="noopener">GitHub ↗</a></p></div></section>
-</main></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jayasri Datchinamoorthy, robotics portfolio</title>
+<meta name="claude:search" content="Portfolio of Jayasri Datchinamoorthy, a robotics and automation engineering student. It shows projects in surgical-inspired robot arms, hand rehabilitation and computer vision, with a tremor filtering animation, skills, training and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--card:#fff;--bg:#f5f8fb;--fg:#13243a;--mu:#52667f;--ac:#1456c4;--ln:#cdd9e8;--r:#d43d4f;--g:#0b8a63;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--card:#16263d;--bg:#0f1b2d;--fg:#e8eff8;--mu:#a3b5cc;--ac:#7fb0ff;--ln:#2a3d59;--r:#ff7585;--g:#4fd6a8;color-scheme:dark}}
+:root[data-theme=dark]{--card:#16263d;--bg:#0f1b2d;--fg:#e8eff8;--mu:#a3b5cc;--ac:#7fb0ff;--ln:#2a3d59;--r:#ff7585;--g:#4fd6a8;color-scheme:dark}
+*{box-sizing:inherit}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Sora,system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:40px 20px}a{color:var(--ac);overflow-wrap:anywhere}
+h1{font-size:clamp(1.75rem,8vw,2.8rem);line-height:1.1;margin:0 0 12px}h2{margin:52px 0 8px;font-size:1.5rem}h3{margin:0;font-size:1.1rem}
+article{border-top:1px solid var(--ln);padding:20px 0}.t,small{color:var(--mu);margin:2px 0}canvas{width:100%;height:150px;display:block;margin-top:28px}
+.k{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+
+body{background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:44px 44px;background-attachment:fixed}
+main{max-width:980px;padding-top:0}nav{display:flex;flex-wrap:wrap;gap:18px;padding:18px 0}nav a{text-decoration:none;font-weight:600}
+.hero{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));align-items:center}
+.stage,article,.box{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:20px}
+.stage canvas{height:300px;margin:0;touch-action:pan-y}button,.btn{font:600 14px Sora,sans-serif;background:var(--ac);color:var(--bg);border:0;border-radius:8px;padding:11px 16px;display:inline-block;text-decoration:none;cursor:pointer;margin:4px 8px 4px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}article{margin:0}.big{margin-bottom:14px;border-top:4px solid var(--ac)}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:13px}.bar span{width:92px;flex:none}.bar i{height:14px;border-radius:4px;background:var(--r)}.bar+.bar i{background:var(--g)}
+.chips span{display:inline-block;border:1px solid var(--ln);border-radius:20px;padding:4px 12px;margin:3px;background:var(--bg);font-size:13px}
+ol{list-style:none;padding:0 0 0 20px;border-left:2px solid var(--ac)}li{margin:0 0 20px}
+article ul{padding-left:18px}article li{margin:0}
+figure{margin:14px 0}img{max-width:100%;border-radius:8px;display:block}figcaption{font-size:12px;color:var(--mu);margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--ln)}
+.demo{margin:14px 0}.demo canvas{width:100%;margin:8px 0;touch-action:pan-y}#hand,#tool{height:260px}#grid{height:auto}.demo input{width:100%}
+#wave{height:120px}#ppe{height:230px}#paint{height:220px;border:1px dashed var(--mu);border-radius:8px}.demo #paint{touch-action:none}
+</style></head><body><main>
+<nav><a href="#projects">Projects</a><a href="#case">Case study</a><a href="#skills">Skills</a><a href="#journey">Experience</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div><h1>Jayasri Datchinamoorthy</h1><p><b>Medical robotics, surgical robotics and robotics automation.</b></p><p>I’m a final-year B.E. Robotics and Automation student who builds software for medical robotics: tremor filtering for surgical-inspired arms, instrument tracking in endoscopy and camera-based hand rehabilitation.</p>
+<a class="btn" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a><a class="btn" href="https://github.com/Jayasri-robotics" target="_blank" rel="noopener">GitHub</a></div>
+<div class="stage"><canvas id="c" aria-label="Robot arm that follows your finger, with hand tremor"></canvas><button id="f" aria-pressed="false">Turn tremor filter on</button><br><small>Move your pointer or finger over the arm. This is an illustration, not the project code.</small></div></div>
+<div class="grid" style="margin-top:28px"><a class="box" href="#tremor" style="text-decoration:none"><b>Tremor filtering</b><br><small>7.5 to 2.0 mm in simulation</small></a><a class="box" href="#instrument" style="text-decoration:none"><b>Instrument tracking</b><br><small>96.1% mAP50 on test images</small></a><a class="box" href="#rehab" style="text-decoration:none"><b>Hand rehabilitation</b><br><small>158 of 160 pinches counted</small></a></div>
+<h2 id="projects">Projects</h2>
+<article class="big"><h3 id="tremor">Tremor filtering on a surgical-inspired robot arm</h3><p class="t">SolidWorks, ROS 2, simulation study</p>
+<p>A robot arm with a two-jaw gripper, and filters that reduce hand tremor. In the RViz demo, a fixed notch filter cut arm-tip RMS error from 7.5 mm to 2.0 mm. On 58 real essential tremor recordings, an adaptive notch gave a 32.4% median reduction, though it did not beat a well-placed fixed notch.</p>
+<b>Arm-tip RMS error in the RViz demo</b><div class="bar"><span>No filter</span><i style="width:55%"></i>7.5 mm</div><div class="bar"><span>Fixed notch</span><i style="width:15%"></i>2.0 mm</div>
+<div class="demo"><b>Try it: pick a filter</b><canvas id="wave" aria-label="Tremor wave"></canvas><button data-m="none">No filter</button><button data-m="fixed">Fixed notch</button><button data-m="ad">Adaptive notch</button><p id="tout" aria-live="polite">No filter: 1.63° simulated RMS error.</p><br><small>Illustration to play with, not the project code.</small></div><p><a href="https://github.com/Jayasri-robotics/surgical-arm-tremor-filter" target="_blank" rel="noopener">View code for tremor filtering</a></p></article><article class="big"><h3 id="instrument">Surgical instrument detection in endoscopy</h3><p class="t">YOLO11n, OpenCV, 8 Hz notch filter, student software demo</p><p>Detects a surgical instrument in gastrointestinal endoscopy images and video, tracks its path and filters it.</p><ul><li>Kvasir-Instrument test split, 118 images: 96.1% mAP50, 97.5% precision, 91.1% recall</li><li>Synthetic video with a known 8 Hz shake: the filter removed almost all of it. This checks the pipeline only, not tremor reduction in surgery</li><li>Limitation: false detections seen on parts of an external video</li></ul><div class="demo"><b>Try it: move the instrument</b><canvas id="tool" aria-label="Instrument with raw red and filtered green paths"></canvas><small>Illustration to play with, not the project code.</small></div><div class="chips"><span>Video frame</span><span>YOLO11n</span><span>Box centre</span><span>Notch filter</span><span>Tracked path</span></div><p><a href="https://github.com/Jayasri-robotics/medical-instrument-detection" target="_blank" rel="noopener">View code for instrument tracking</a></p></article><article class="big"><h3 id="rehab">Vision-guided hand rehabilitation</h3><p class="t">Python, OpenCV, MediaPipe</p><p>A camera-based system that gives measurable feedback during hand rehabilitation exercises.</p><ul><li>Finger extension, fist flexion and thumb-index pinch</li><li>Joint-angle and range-of-motion measurement</li><li>Dashboard for repetitions, speed and consistency</li></ul><div class="demo"><b>Try it: bend the fingers, then open them</b><canvas id="hand" aria-label="Hand skeleton with 21 points"></canvas><input type="range" id="curl" min="0" max="100" value="0" aria-label="Finger bend"><p id="hout" aria-live="polite"></p><p>In my small manual test the real prototype counted 158 of 160 pinches. It is not clinically validated.</p><small>Illustration to play with, not the project code.</small></div><div class="chips"><span>Camera</span><span>Hand landmarks</span><span>Joint angles</span><span>Dashboard</span></div><p><a href="https://github.com/Jayasri-robotics/vision-guided-robotic-hand-rehabilitation" target="_blank" rel="noopener">View code for hand rehabilitation</a></p></article><article class="big"><h3>Medical PPE detection</h3><p class="t">YOLO11s, trained for 100 epochs</p><p>Detects coveralls, gloves, goggles and masks.</p><ul><li>87.7% mAP50 and 84.9% recall on 221 test images, up from 82.7% and 76.2% with YOLO11n</li><li>Gloves recall improved from 56.6% to 73.4%</li><li>Limitation: some gloves are still missed; tested on dataset images only</li></ul><div class="demo"><b>Try it: compare the two models</b><canvas id="ppe" aria-label="Cartoon worker with detection boxes"></canvas><button data-v="n">YOLO11n</button><button data-v="s">YOLO11s</button><p id="pout" aria-live="polite">YOLO11s: gloves recall 73.4%, overall mAP50 87.7%.</p><br><small>Illustration to play with, not the project code.</small></div><div class="chips"><span>Dataset</span><span>Train YOLO11s</span><span>Evaluate</span><span>Detect</span></div><p><a href="https://github.com/Jayasri-robotics/medical-instrument-detection" target="_blank" rel="noopener">View code for PPE detection</a></p></article><article class="big"><h3>Grid robot navigation</h3><p class="t">C++, breadth-first search</p><p>A simulator where a robot finds its way across a grid without hitting obstacles.</p><ul><li>Shortest-path planning with BFS</li><li>Obstacle detection</li><li>Obstacle-avoidance logic</li></ul><div class="demo"><b>Try it: tap cells to add walls</b><canvas id="grid" aria-label="Grid with robot path"></canvas><p id="gout" aria-live="polite"></p><small>Illustration to play with, not the project code.</small></div><div class="chips"><span>Grid map</span><span>Detect obstacles</span><span>BFS</span><span>Shortest path</span></div><p><a href="https://github.com/jayasri2711/robot-movement-simulator" target="_blank" rel="noopener">View code for grid robot navigation</a></p></article><article class="big"><h3>Virtual painting</h3><p class="t">Python, OpenCV, MediaPipe</p><p>A touch-free drawing app where your hand is the brush.</p><ul><li>Real-time hand tracking</li><li>Gesture-based drawing</li></ul><div class="demo"><b>Try it: draw with your finger</b><canvas id="paint" aria-label="Drawing area"></canvas><button id="clr">Clear drawing</button><br><small>Illustration to play with, not the project code.</small></div><div class="chips"><span>Webcam</span><span>Hand tracking</span><span>Gesture</span><span>Canvas</span></div><p><a href="https://github.com/Jayasri-robotics/virtual-painting" target="_blank" rel="noopener">View code for virtual painting</a></p></article>
+<h2 id="case">Case study: what I learned</h2><div class="box"><h3>Tremor filters</h3>
+<div style="overflow-x:auto"><table><tr><th>Method</th><th>Simulated RMS error, 6–12 Hz</th><th>Real tremor, median reduction, 3–15 Hz</th></tr>
+<tr><td>No filter</td><td>1.63°</td><td>n/a</td></tr><tr><td>Fixed notch 8.5 Hz</td><td>0.81°</td><td>16.9%</td></tr><tr><td>Fixed notch 6 Hz</td><td>not tested</td><td>40.7%</td></tr><tr><td>Adaptive notch</td><td>0.21°</td><td>32.4%</td></tr></table></div>
+<p>A good result on a clean signal does not carry over automatically. The recordings are from patients, not surgeons, and there is no hardware yet.</p></div>
+<div class="box" style="margin-top:14px"><h3>Looking past the score</h3><p>My first PPE model labelled a stethoscope as a glove. After retraining, that error was gone in the same image, but a bag was labelled as a glove. So I check outputs image by image, not only mAP.</p>
+<h3>Next steps</h3><ul><li>Feed a tracked instrument path into the tremor filters, using video with a known tool position</li><li>Compare YOLO11n and YOLO11s with the same number of epochs</li><li>Study why the adaptive filter lost to the 6 Hz fixed notch on real tremor</li></ul>
+<small>Both projects are software prototypes, not clinically tested, built with help from AI coding assistants.</small></div>
+<h2 id="skills">Skills</h2><div class="grid"><div class="box"><h3>Robotics</h3><div class="chips"><span>ROS 2</span><span>URDF</span><span>RViz</span><span>Path planning</span></div></div><div class="box"><h3>Vision and AI</h3><div class="chips"><span>OpenCV</span><span>MediaPipe</span><span>YOLO11</span></div></div><div class="box"><h3>Code and design</h3><div class="chips"><span>Python</span><span>C++</span><span>SolidWorks</span><span>GitHub</span></div></div></div>
+<h2 id="journey">Experience and training</h2><ol>
+<li><b>Robotics and Controls Job Simulation</b><br><small>Johnson &amp; Johnson MedTech on Forage, Dec 2026</small><br>Virtual tasks on surgical robot-arm delay diagnosis and responsiveness.</li>
+<li><b>Drone Technology Workshop</b><br><small>Entudio, Feb 2026</small><br>Assembly, flight-controller setup, calibration and live flight.</li>
+<li><b>Tool Design Hackathon Internship</b><br><small>Penta CAD Technology, Jan to Mar 2026</small><br>Designed a two-finger robotic arm gripper in SolidWorks.</li></ol>
+<h2>Education</h2><p>B.E. Robotics and Automation, Annai Mathammal Sheela Engineering College. Expected June 2027, CGPA 7.6/10.</p>
+<h2 id="contact">Contact</h2><div class="box"><p>I’m looking for internships in <b>medical robotics, surgical robotics and robotics automation</b>.</p>
+<p><b>moorthyjayasri3@gmail.com</b></p>
+<a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=moorthyjayasri3@gmail.com" target="_blank" rel="noopener">Write in Gmail</a><button id="cp">Copy email address</button>
+<p><a href="https://github.com/Jayasri-robotics" target="_blank" rel="noopener">GitHub profile</a><br><a href="https://linkedin.com/in/jayasri-datchinamoorthy-8b8473449/" target="_blank" rel="noopener">LinkedIn profile</a></p></div>
+</main><script>
+const c=document.getElementById('c'),x=c.getContext('2d'),f=document.getElementById('f'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let on=false,m=null,trail=[];
+f.onclick=()=>{on=!on;trail=[];f.textContent='Turn tremor filter '+(on?'off':'on');f.setAttribute('aria-pressed',on)};
+c.onpointermove=c.onpointerdown=e=>{m=[e.offsetX,e.offsetY]};
+function d(ms){const w=c.width=c.clientWidth,h=c.height=300,t=still?0:ms/1000,v=n=>getComputedStyle(document.documentElement).getPropertyValue(n);
+const k=still?0:on?1:9,p=m||[w*.55+50*Math.cos(t),130+40*Math.sin(t*1.3)],tx=p[0]+k*Math.sin(t*53),ty=p[1]+k*Math.cos(t*47);
+const bx=w*.2,by=280,L=Math.min(150,w*.42),dx=tx-bx,dy=ty-by,r=Math.min(Math.hypot(dx,dy),2*L-1),q=Math.atan2(dy,dx)-Math.acos(r/(2*L)),ex=bx+L*Math.cos(q),ey=by+L*Math.sin(q),g=Math.atan2(by+r*Math.sin(Math.atan2(dy,dx))-ey,bx+r*Math.cos(Math.atan2(dy,dx))-ex),px=ex+L*Math.cos(g),py=ey+L*Math.sin(g);
+trail.push([px,py]);if(trail.length>90)trail.shift();
+const line=(pts,col,wd)=>{x.beginPath();x.strokeStyle=col;x.lineWidth=wd;x.lineCap=x.lineJoin='round';pts.forEach((a,i)=>i?x.lineTo(...a):x.moveTo(...a));x.stroke()};
+line(trail,v(on?'--g':'--r'),2);line([[bx,by],[ex,ey],[px,py]],v('--ac'),12);line([[bx-30,by+8],[bx+30,by+8]],v('--fg'),10);
+for(const s of [-.5,.5])line([[px,py],[px+16*Math.cos(g+s),py+16*Math.sin(g+s)],[px+30*Math.cos(g+s/4),py+30*Math.sin(g+s/4)]],v('--fg'),4);
+for(const j of [[bx,by],[ex,ey],[px,py]]){x.beginPath();x.fillStyle=v('--fg');x.arc(...j,7,0,7);x.fill()}
+requestAnimationFrame(d)}
+requestAnimationFrame(d);
+const cp=document.getElementById('cp');cp.onclick=async()=>{try{await navigator.clipboard.writeText('moorthyjayasri3@gmail.com');cp.textContent='Email copied'}catch(e){cp.textContent='Press and hold the address to copy'}};
+</script><script>
+(()=>{
+const $=i=>document.getElementById(i),col=n=>getComputedStyle(document.documentElement).getPropertyValue(n);
+const fit=(c,h)=>{const w=c.clientWidth;c.width=w;c.height=h;return[c.getContext('2d'),w,h]};
+const line=(x,p,c,w)=>{x.beginPath();x.strokeStyle=c;x.lineWidth=w;x.lineCap='round';p.forEach((a,i)=>i?x.lineTo(...a):x.moveTo(...a));x.stroke()};
+const dot=(x,a,c,r)=>{x.beginPath();x.fillStyle=c;x.arc(...a,r,0,7);x.fill()};
+const hc=$('hand'),sl=$('curl');let reps=0,closed=false;
+function hand(){const [x,w,h]=fit(hc,260),k=sl.value/100,wr=[w/2,240];
+[[-62,.8],[-30,1],[0,1.1],[30,1],[58,.75]].forEach(([dx,s],i)=>{let p=[w/2+dx,i?150:190],a=-Math.PI/2+dx/(i?260:65);const pts=[wr,p];
+for(const len of [36,28,22]){a+=k*(i?1.05:.6);p=[p[0]+len*s*Math.cos(a),p[1]+len*s*Math.sin(a)];pts.push(p)}
+line(x,pts,col('--g'),3);pts.forEach(q=>dot(x,q,col('--r'),4))});
+if(k>.7)closed=true;else if(k<.3&&closed){closed=false;reps++}
+$('hout').textContent='Index joint angle: '+Math.round(180-k*60)+'° · Reps: '+reps}
+sl.oninput=hand;addEventListener('resize',hand);hand();
+const tc=$('tool');let m=null,raw=[],fil=[],f=null;
+tc.onpointermove=tc.onpointerdown=e=>{m=[e.offsetX,e.offsetY]};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function tool(ms){const [x,w,h]=fit(tc,260),t=ms/1000,p=m||(still?[w/2,h/2]:[w/2+w*.25*Math.cos(t),h/2+60*Math.sin(t*1.7)]);
+const s=still?0:10,q=[p[0]+s*Math.sin(t*50),p[1]+s*Math.cos(t*43)];
+f=f?[f[0]+.12*(q[0]-f[0]),f[1]+.12*(q[1]-f[1])]:q;raw.push(q);fil.push(f);if(raw.length>80){raw.shift();fil.shift()}
+line(x,[[q[0]+90,h+30],q],col('--mu'),16);line(x,[q,[q[0]-16,q[1]-4]],col('--fg'),4);line(x,[q,[q[0]-4,q[1]-18]],col('--fg'),4);
+line(x,raw,col('--r'),2);line(x,fil,col('--g'),3);
+x.strokeStyle=col('--ac');x.lineWidth=2;x.strokeRect(q[0]-30,q[1]-30,80,80);x.fillStyle=col('--ac');x.font='12px sans-serif';x.fillText('instrument',q[0]-30,q[1]-36);
+dot(x,q,col('--r'),5);dot(x,f,col('--g'),5);requestAnimationFrame(tool)}
+requestAnimationFrame(tool);
+const gc=$('grid'),C=10,R=7,wall=new Set([13,23,33,43,26,36,46,56]);
+function path(){const prev={0:-1},q=[0];while(q.length){const a=q.shift(),c=a%C;
+for(const b of [a-C,a+C,c?a-1:-1,c<C-1?a+1:-1])if(b>=0&&b<C*R&&!wall.has(b)&&!(b in prev)){prev[b]=a;q.push(b)}}
+const out=[];if(C*R-1 in prev)for(let a=C*R-1;a>=0;a=prev[a])out.unshift(a);return out}
+let route=path(),step=0;
+function grid(){const s=gc.clientWidth/C,[x]=fit(gc,s*R),mid=a=>[(a%C+.5)*s,(Math.floor(a/C)+.5)*s];
+for(let a=0;a<C*R;a++){x.fillStyle=col(wall.has(a)?'--fg':'--ln');x.fillRect(a%C*s+1,Math.floor(a/C)*s+1,s-2,s-2)}
+line(x,route.map(mid),col('--g'),4);dot(x,mid(C*R-1),col('--r'),s/4);dot(x,mid(route[step%(route.length||1)]||0),col('--ac'),s/3);
+$('gout').textContent=route.length?'Shortest path: '+(route.length-1)+' steps':'No path. Remove a wall.'}
+gc.onclick=e=>{const s=gc.clientWidth/C,a=Math.min(R-1,Math.floor(e.offsetY/s))*C+Math.min(C-1,Math.floor(e.offsetX/s));if(a&&a!==C*R-1){wall.has(a)?wall.delete(a):wall.add(a);route=path();step=0;grid()}};
+setInterval(()=>{if(!still)step++;grid()},300);grid();
+})();
+</script><script>
+(()=>{
+const $=i=>document.getElementById(i),col=n=>getComputedStyle(document.documentElement).getPropertyValue(n);
+const fit=(c,h)=>{const w=c.clientWidth;c.width=w;c.height=h;return[c.getContext('2d'),w]};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const modes={none:[1,'No filter: 1.63° simulated RMS error.'],fixed:[.5,'Fixed 8.5 Hz notch: 0.81° simulated, 16.9% median reduction on real tremor.'],ad:[.13,'Adaptive notch: 0.21° simulated, 32.4% on real tremor. A fixed 6 Hz notch did better on real data (40.7%).']};
+let md='none';
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{md=b.dataset.m;$('tout').textContent=modes[md][1]});
+function wave(ms){const c=$('wave'),[x,w]=fit(c,120),t=still?0:ms/600;x.beginPath();x.strokeStyle=col(md==='none'?'--r':'--g');x.lineWidth=2;
+for(let i=0;i<=w;i+=2){const y=60+25*Math.sin(i/60+t)+22*modes[md][0]*Math.sin(i/5+t*6);i?x.lineTo(i,y):x.moveTo(i,y)}x.stroke();if(!still)requestAnimationFrame(wave)}
+requestAnimationFrame(wave);
+let v='s';
+function ppe(){const c=$('ppe'),[x,w]=fit(c,230),m=w/2;
+const r=(a,b,d,e,f)=>{x.fillStyle=f;x.fillRect(a,b,d,e)},box=(a,b,d,e,t)=>{x.strokeStyle=col('--ac');x.lineWidth=2;x.strokeRect(a,b,d,e);x.fillStyle=col('--ac');x.font='11px sans-serif';x.fillText(t,a,b-3)};
+r(m-35,85,70,130,col('--ln'));x.beginPath();x.arc(m,55,26,0,7);x.fillStyle=col('--mu');x.fill();
+r(m-20,46,40,9,col('--fg'));r(m-17,61,34,15,col('--g'));r(m-62,100,27,16,col('--ln'));r(m+35,100,27,16,col('--ln'));r(m-78,98,18,20,col('--r'));r(m+60,98,18,20,col('--r'));
+box(m-44,82,88,138,'Coverall');box(m-24,42,48,17,'Goggles');box(m-21,59,42,21,'Mask');box(m-82,94,26,28,'Glove');if(v==='s')box(m+56,94,26,28,'Glove')}
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{v=b.dataset.v;ppe();$('pout').textContent=v==='s'?'YOLO11s: gloves recall 73.4%, overall mAP50 87.7%.':'YOLO11n: gloves recall 56.6%, overall mAP50 82.7%.'});
+addEventListener('resize',ppe);ppe();
+const p=$('paint'),[g]=fit(p,220);let last=null;
+p.onpointerdown=e=>{p.setPointerCapture(e.pointerId);last=[e.offsetX,e.offsetY]};
+p.onpointermove=e=>{if(!last)return;const k=p.width/p.clientWidth,n=[e.offsetX,e.offsetY];g.beginPath();g.strokeStyle=col('--ac');g.lineWidth=6;g.lineCap='round';g.moveTo(last[0]*k,last[1]);g.lineTo(n[0]*k,n[1]);g.stroke();last=n};
+p.onpointerup=p.onpointercancel=()=>{last=null};
+$('clr').onclick=()=>g.clearRect(0,0,p.width,p.height);
+})();
+</script></body></html>
